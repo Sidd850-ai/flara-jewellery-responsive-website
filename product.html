@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+      	<link href="css/style.css" rel="stylesheet" type="text/css">
+        <link href="css/cart.css" rel="stylesheet" type="text/css">
+        <link href="css/responsive.css" rel="stylesheet" type="text/css">
+
+
+    <!-- Bootstrap -->
+	  <link href="css/bootstrap-4.4.1.css" rel="stylesheet">	  
+	  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+	  
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    
+     
+    <title>Flara Exclusive Jewellery</title>
+
+  </head>
+  <body>
+<!-- ================= OFFER MARQUEE ================= -->
+
+    <section class="offer-bar">
+    <div class="offer-marquee">
+        <marquee behavior="" direction="">🎁 Flat 10% Off On Bridal Collections  &nbsp; &nbsp; &nbsp; &nbsp; 💎 Hallmarked Gold Jewellery   &nbsp; &nbsp; &nbsp; &nbsp; ✨ Free Insured Shipping Across India</marquee>
+    </div>
+
+    <div class="offer-actions">
+        <a href="#" class="offer-link">Book Appointment</a>
+        <a href="#" class="offer-link">Call Us</a>
+        <a href="#" class="offer-link">WhatsApp</a>
+
+        <a href="#" class="locate-btn">
+            <i class="fas fa-map-marker-alt"></i>
+            Locate Us
+        </a>
+    </div>
+</section>
+
+<!-- ================= NAVBAR ================= -->
+
+<div class="container-fluid p-0">
+<nav class="navbar navbar-expand-lg navbar-light mynavbar">
+
+  <!-- Logo -->
+  <a class="navbar-brand" href="#">
+    <img src="images/logo.png" class="logoimg" alt="Logo">
+  </a>
+
+  <!-- Mobile Toggle -->
+  <button class="navbar-toggler" type="button"
+          data-toggle="collapse"
+          data-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <!-- Navbar Content -->
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+<ul class="navbar-nav mx-auto">
+
+  <!-- Home -->
+  <li class="nav-item ">
+    <a class="nav-link" href="index.html">Home</a>
+  </li>
+
+  <!-- Jewellery Dropdown -->
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle"
+       href="#"
+       id="jewelleryMenu"
+       role="button"
+       data-toggle="dropdown">
+      Jewellery
+    </a>
+    <div class="dropdown-menu" aria-labelledby="jewelleryMenu">
+      <a class="dropdown-item" href="all-jewellery.html">All Jewellery</a>
+        <a class="dropdown-item" href="#">Rings</a>
+      <a class="dropdown-item" href="#">Necklaces</a>
+      <a class="dropdown-item" href="#">Earrings</a>
+      <a class="dropdown-item" href="#">Bracelets</a>
+    </div>
+  </li>
+
+  <!-- Collections Dropdown -->
+  <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle"
+       href="#"
+       id="collectionsMenu"
+       role="button"
+       data-toggle="dropdown">
+      Collections
+    </a>
+    <div class="dropdown-menu" aria-labelledby="collectionsMenu">
+      <a class="dropdown-item" href="#">Bridal Collection</a>
+      <a class="dropdown-item" href="#">Festive Collection</a>
+      <a class="dropdown-item" href="#">Daily Wear</a>
+      <a class="dropdown-item" href="#">Luxury Collection</a>
+    </div>
+  </li>
+
+  <!-- Gifts Dropdown -->
+  <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle"
+       href="#"
+       id="giftsMenu"
+       role="button"
+       data-toggle="dropdown">
+      Gifts
+    </a>
+    <div class="dropdown-menu" aria-labelledby="giftsMenu">
+      <a class="dropdown-item" href="#">For Her</a>
+      <a class="dropdown-item" href="#">For Him</a>
+      <a class="dropdown-item" href="#">Anniversary Gifts</a>
+      <a class="dropdown-item" href="#">Wedding Gifts</a>
+    </div>
+  </li>
+
+  <!-- Offers Dropdown -->
+  <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle"
+       href="#"
+       id="offersMenu"
+       role="button"
+       data-toggle="dropdown">
+      Offers
+    </a>
+    <div class="dropdown-menu" aria-labelledby="offersMenu">
+      <a class="dropdown-item" href="#">New Arrivals</a>
+      <a class="dropdown-item" href="#">Best Sellers</a>
+      <a class="dropdown-item" href="#">Special Discounts</a>
+    </div>
+  </li>
+
+  <!-- Rate -->
+  <li class="nav-item">
+    <a class="nav-link" href="#">Rate</a>
+  </li>
+
+  <!-- Contact Us -->
+  <li class="nav-item">
+    <a class="nav-link" href="contactus.html">Contact Us</a>
+  </li>
+
+</ul>
+
+<!-- Search + Icons -->
+<form class="form-inline my-2 my-lg-0">
+
+    <input class="form-control mr-sm-2"
+           type="search"
+           placeholder="Search">
+
+    <button class="btn my-2 my-sm-0 jewel-btn-gold jewel-btn-search" style="background-color: #dcaf61;"
+            type="submit">
+        Search
+    </button>
+
+    <!-- Wishlist -->
+    <a href="wishlist.html" class="nav-icon-btn ml-3"
+    onclick="openWishlist(); return false;">
+        <i class="bi bi-heart"></i>
+        <span class="cart-count">3</span>
+    </a>
+
+    <!-- Cart -->
+    <a href="cart-drawer.html" class="nav-icon-btn ml-2"
+    onclick="openCart(); return false;">
+        <i class="bi bi-bag"></i>
+        <span class="cart-count">2</span>
+    </a>
+
+    <!-- User Profile -->
+<a href="profile.html" class="nav-icon-btn ml-2">
+    <i class="bi bi-person-fill"></i>
+</a>
+
+</form>
+
+  </div>
+</nav>
+
+<!------------ CART-DRAWER----------->
+
+<!-- OVERLAY -->
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+
+<!-- CART DRAWER -->
+<div class="cart-drawer" id="cartDrawer">
+
+    <!-- HEADER -->
+    <div class="cart-header">
+
+        <h3>
+            Your Cart
+            <span class="cart-count">1</span>
+        </h3>
+
+        <button class="cart-close" onclick="closeCart()">
+            <i class="bi bi-x-lg"></i>
+        </button>
+
+    </div>
+
+    <!-- BODY -->
+    <div class="cart-body">
+
+        <!-- LEFT -->
+        <div class="cart-left">
+
+            <div class="cart-item">
+
+                <img src="images/bestsell1.webp"
+                     class="cart-product-img"
+                     alt="">
+
+                <div class="cart-item-info">
+
+                    <h5>Golden Kerala Necklace Set</h5>
+
+                    <div class="cart-meta">
+                        <span>22KT Pure Gold</span>
+                    </div>
+
+                    <div class="cart-meta">
+                        Purity: Gold
+                    </div>
+
+                    <div class="cart-price-area">
+
+                        <div>
+                            <span class="old-price">
+                                ₹89,999
+                            </span>
+
+                            <h4 class="new-price">
+                                ₹85,000
+                            </h4>
+                        </div>
+
+                        <div class="qty-box">
+
+                            <button>-</button>
+
+                            <span>1</span>
+
+                            <button>+</button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div class="cart-right">
+
+            <h4 class="recommend-title">
+                Complete Your Look
+            </h4>
+
+            <!-- PRODUCT -->
+            <div class="recommend-item">
+
+                <img src="images/jewel5.jpg">
+
+                <div>
+
+                    <h6>
+                        Eternity Band Diamond Ring
+                    </h6>
+
+                    <div class="recommend-price">
+                        ₹36,500
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="recommend-item">
+
+                <img src="images/jewel4.jpg">
+
+                <div>
+
+                    <h6>
+                        Twisted Rope Gold Bangle Pair
+                    </h6>
+
+                    <div class="recommend-price">
+                        ₹28,000
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="recommend-item">
+
+                <img src="images/jewel8.jpg">
+
+                <div>
+
+                    <h6>
+                        Solitaire Diamond Pendant
+                    </h6>
+
+                    <div class="recommend-price">
+                        ₹62,500
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="cart-footer">
+
+        <div class="total-box">
+
+            <div>
+
+                <h5>Total</h5>
+
+                <small>
+                    You saved ₹4,999
+                </small>
+
+            </div>
+
+            <h3>
+                ₹85,000
+            </h3>
+
+        </div>
+
+        <button class="checkout-btn" onclick="window.location.href='checkout1.html'">
+            Secure Checkout
+        </button>
+
+    </div>
+
+</div>
+
+<!------------ CART-DRAWER ENDS HERE ----------->
+<!------------ WHISLIST-DRAWER----------->
+
+<div class="wishlist-overlay" id="wishlistOverlay" onclick="closeWishlist()"></div>
+
+<div class="wishlist-drawer" id="wishlistDrawer">
+
+    <div class="wishlist-header">
+
+        <h3>
+            Wishlist
+            <span class="wishlist-count">3</span>
+        </h3>
+
+        <button class="wishlist-close"
+                onclick="closeWishlist()">
+            <i class="bi bi-x-lg"></i>
+        </button>
+
+    </div>
+
+    <div class="wishlist-body">
+
+        <!-- Item 1 -->
+        <div class="wishlist-item">
+
+            <img src="images/party9.jpg"
+                 class="wishlist-img">
+
+            <div class="wishlist-info">
+
+                <h5>Ornate American Diamond Party Set</h5>
+
+                <div class="wishlist-price">
+                    ₹1,57,999
+                </div>
+
+                <button class="wishlist-cart-btn">
+                    Add To Bag
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Item 2 -->
+        <div class="wishlist-item">
+
+            <img src="images/bestsell4.jpg"
+                 class="wishlist-img">
+
+            <div class="wishlist-info">
+
+                <h5>Royal Heritage Gold Bangles</h5>
+
+                <div class="wishlist-price">
+                    ₹45,500
+                </div>
+
+                <button class="wishlist-cart-btn">
+                    Add To Bag
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Item 3 -->
+        <div class="wishlist-item">
+
+            <img src="images/jewel3.jpg"
+                 class="wishlist-img">
+
+            <div class="wishlist-info">
+
+                <h5>Regal Ruby Drop Earrings</h5>
+
+                <div class="wishlist-price">
+                    ₹18,999
+                </div>
+
+                <button class="wishlist-cart-btn">
+                    Add To Bag
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="wishlist-footer">
+
+        <a href="#"
+           class="wishlist-view-btn">
+            View Full Wishlist
+        </a>
+
+    </div>
+
+</div>
+
+<!------------ WISHLIST ENDS HERE ----------->
+
+
+<!-- OFFER SECTION -->
+<div class="offer-banner">
+
+    <div class="offer-content">
+
+        <span class="offer-text">
+            Flat 25% OFF on Making Charges
+        </span>
+
+        <p class="mb-0 text-muted">
+            Limited period festive jewellery offer
+        </p>
+
+    </div>
+
+    <div class="offer-icon">
+        <i class="bi bi-percent"></i>
+    </div>
+
+</div>
+
+<!--------- JEWELLERY DESCRIPTION ---------------->
+
+<div class="container" >
+    <div class="product-wrapper">
+
+        <div class="row">
+
+            <!-- LEFT SIDE -->
+            <div class="col-lg-6 mb-4">
+                <div class="row">
+
+                    <!-- THUMBNAILS -->
+                    <div class="col-2">
+                        <div class="thumb-wrapper d-flex flex-column">
+                            <img src="images/bestsell1.webp" class="thumb-img" onclick="changeImage(this)" >
+                            <img src="images/product1.png" class="thumb-img" onclick="changeImage(this)" >
+                            <img src="images/product2.png" class="thumb-img" onclick="changeImage(this)" >
+                            <img src="images/product3.png" class="thumb-img" onclick="changeImage(this)" >
+                            <img src="images/product4.png" class="thumb-img" onclick="changeImage(this)" >
+                        </div>
+                    </div>
+
+                    <!-- MAIN IMAGE -->
+                    <div class="col-10">
+                        <img id="mainProductImage" src="images/bestsell1.webp"  class="main-image img-fluid" >
+                        <!-- BOTTOM VIDEO -->
+                         <video class="product-video" autoplay muted loop playsinline > <source src="videos/jwellery.mp4" type="video/mp4"> </video>
+                    </div>
+                </div>
+
+                <!-- CERTIFIED -->
+                <div class="mt-4 d-flex align-items-center">
+                    <span class="mr-3 font-weight-bold">
+                        Certified By
+                    </span>
+                    <div class="bg-light px-4 py-2 rounded">
+                        BIS Hallmark
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="col-lg-6">
+
+                <!-- RATING -->
+                <span class="badge badge-light text-black mb-3 p-2"> ⭐ 4.8 Ratings </span>
+                <!-- TITLE -->
+                <h2 class="font-weight-bold"> Golden Kerala Necklace Set</h2>
+                <!-- PRICE -->
+                <div class="price mb-3"> ₹89,999 </div>
+                <!-- DESCRIPTION -->
+                <p class="text-muted">Elegant handcrafted jewellery designed with premium finishing and luxurious detailing perfect for weddings, festive wear and special occasions.</p>
+                <!-- QUANTITY -->
+                <div class="mb-4">
+                    <label class="font-weight-bold d-block mb-2"> Quantity </label>
+                    <input type="number" class="form-control quantity-input" value="1" min="1" >
+                </div>
+
+                <!-- OPTIONS -->
+                <div class="mb-4">
+
+                    <label class="font-weight-bold d-block mb-3">
+                        Select Options
+                    </label>
+
+                    <div class="option-group">
+
+                        <button class="option-btn">
+                            Size
+                        </button>
+
+                        <button class="option-btn">
+                            Metal
+                        </button>
+
+                        <button class="option-btn">
+                            Diamond
+                        </button>
+
+                        <button class="option-btn">
+                            Customize
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- BUTTONS -->
+                <div class="row">
+
+                    <div class="col-10">
+
+                        <button class="cart-btn mb-3" onclick="window.location.href='cart-drawer.html'">
+                        ADD TO BAG
+                        </button>
+
+                        <button class="buy-btn" onclick="openCart(); return false; ">
+                        BUY NOW
+                        </button>
+
+                    </div>
+
+                    <div class="col-2">
+
+                        <div class="icon-wrapper">
+
+                            <div class="icon-box mb-3">
+                                <i class="bi bi-heart"></i>
+                            </div>
+
+                            <div class="icon-box">
+                                <i class="bi bi-share"></i>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+               <!-- PRODUCT CONFIGURATION SECTION -->
+
+        <div class="product-config-section mt-5">
+
+    <!-- BUTTONS -->
+
+<div class="config-tabs mb-4">
+    <div class="btn-group w-100" role="group">
+        <button type="button" class="btn config-btn active" onclick="showConfig('details', this)"> PRODUCT </button>
+        <button type="button" class="btn config-btn" onclick="showConfig('price', this)"> PRICE BREAKUP </button>
+    </div>
+</div>
+
+   <!-- CONTENT BOX -->
+    <div class="config-content-box">
+
+        <!-- PRODUCT DETAILS -->
+        <div class="config-content active-config" id="details">
+
+            <ul class="mb-0">
+                <li>22K Pure Gold Finish</li>
+                <li>Premium Temple Jewellery Design</li>
+                <li>Handcrafted Luxury Detailing</li>
+                <li>Certified Quality Jewellery</li>
+                <li>Perfect For Bridal & Festive Wear</li>
+            </ul>
+
+        </div>
+
+        <!-- PRICE BREAKUP -->
+        <div class="config-content" id="price">
+
+            <div class="price-breakup-box">
+
+                <h4 class="price-title">
+                    Price Breakup
+                </h4>
+
+                <table class="table price-table mb-0">
+
+                    <tbody>
+
+                        <tr>
+                            <td>22K Gold</td>
+                            <td>11.2 gm</td>
+                            <td>₹ 75,000</td>
+                        </tr>
+
+                        <tr>
+                            <td>Making Charges</td>
+                            <td>-</td>
+                            <td>₹ 10,000</td>
+                        </tr>
+
+                        <tr>
+                            <td>Other / Stone Charges</td>
+                            <td>-</td>
+                            <td>₹ 3,000</td>
+                        </tr>
+
+                        <tr class="subtotal-row">
+                            <td>Subtotal</td>
+                            <td></td>
+                            <td>₹ 88,000</td>
+                        </tr>
+
+                        <tr>
+                            <td>GST (3%)</td>
+                            <td></td>
+                            <td>₹ 2,640</td>
+                        </tr>
+
+                        <tr class="total-row">
+                            <td>Total</td>
+                            <td></td>
+                            <td>₹ 90,640</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    </div>
+</div>
+<!-- DIV CONATINER ENDS HERE -->
+
+
+<!-- TRUST FEATURES SECTION -->
+ 
+<div class="trust-section mt-5">
+
+    <div class="row text-center">
+
+        <!-- ITEM 1 -->
+        <div class="col-md-3 col-6 mb-4">
+
+            <div class="trust-box">
+
+                <i class="bi bi-patch-check-fill trust-icon"></i>
+
+                <h6>
+                    100% Certified
+                </h6>
+
+                <p>
+                    BIS Hallmarked Jewellery
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ITEM 2 -->
+        <div class="col-md-3 col-6 mb-4">
+
+            <div class="trust-box">
+
+                <i class="bi bi-arrow-repeat trust-icon"></i>
+
+                <h6>
+                    Easy Exchange
+                </h6>
+
+                <p>
+                    Hassle-free Exchange Available
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ITEM 3 -->
+        <div class="col-md-3 col-6 mb-4">
+
+            <div class="trust-box">
+
+                <i class="bi bi-cash-coin trust-icon"></i>
+
+                <h6>
+                    Money Back
+                </h6>
+
+                <p>
+                    15 Days Return Policy
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- ITEM 4 -->
+        <div class="col-md-3 col-6 mb-4">
+
+            <div class="trust-box">
+
+                <i class="bi bi-truck trust-icon"></i>
+
+                <h6>
+                    Free Shipping
+                </h6>
+
+                <p>
+                    Secure Delivery Across India
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<!-- DELIVERY / STORE / TRIAL SECTION -->
+
+<div class="delivery-section mt-5">
+    <div class="row">
+        <!-- LEFT COLUMN -->
+        <div class="col-lg-6 mb-4">
+            <div class="delivery-box">
+                <h4 class="section-title mb-4"> Delivery, Store & Trial </h4>
+
+                <!-- LOCATION -->
+
+                <label class="input-label"> Enter Location </label>
+                <div class="input-group mb-4">
+                    <input type="text" class="form-control custom-input" placeholder="Enter Pincode or City" >
+                    <div class="input-group-append">
+                        <button class="btn check-btn"> Check </button>
+                    </div>
+                </div>
+
+                <!-- DATE -->
+
+                <label class="input-label"> Expected Delivery Date </label>
+                <input type="date" class="form-control custom-input">
+
+                <!-- DELIVERY INFO -->
+
+                <div class="delivery-note mt-4">
+                    <i class="bi bi-truck"></i>
+                    Estimated delivery within 5-7 business days.
+                </div>
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="col-lg-6">
+            <div class="row">
+
+                <!-- TRY AT HOME -->
+                <div class="col-md-6 mb-4">
+                    <div class="service-box">
+                        <i class="bi bi-house-heart service-icon"></i>
+                        <h5>Try At Home</h5>
+                        <p>Experience jewellery at home before purchase with expert assistance.</p>
+                        <button class="service-btn">Try Now</button>
+                    </div>
+                </div>
+
+                <!-- STORE NEARBY -->
+                <div class="col-md-6 mb-4">
+                    <div class="service-box">
+                        <i class="bi bi-geo-alt service-icon"></i>
+                        <h5>Store Nearby</h5>
+                        <p>Find your nearest Flara showroom and explore collections in person.</p>
+                        <button class="service-btn">
+                            Find Store
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- WHATSAPP -->
+<a href="#" class="whatsapp-btn">
+    <i class="bi bi-whatsapp"></i>
+</a>
+
+</div>
+</div>
+</div>
+	  
+	 <!------------ACCORDIANS----------->
+
+<section class="faq-section">
+
+    <div class="faq-heading">
+        <span>Support</span>
+        <h2>Frequently Asked Questions</h2>
+        <p>
+            Everything you need to know about orders,
+            delivery, returns and jewellery care.
+        </p>
+    </div>
+
+    <div class="faq-container">
+
+        <details class="faq-item" open>
+            <summary>
+                How long does delivery take?
+            </summary>
+            <p>
+                Most orders are delivered within 3–7 business days depending on your location.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>
+                Are all jewellery pieces certified?
+            </summary>
+            <p>
+                Yes. Every Flara jewellery piece comes with authenticity and hallmark certification.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>
+                Do you offer returns or exchanges?
+            </summary>
+            <p>
+                We provide hassle-free returns and exchanges according to our return policy.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>
+                Can I customize a jewellery design?
+            </summary>
+            <p>
+                Yes. Our design consultants can help create personalized jewellery for special occasions.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>
+                How should I care for my jewellery?
+            </summary>
+            <p>
+                Store jewellery in a dry place and clean it periodically using a soft cloth.
+            </p>
+        </details>
+
+    </div>
+
+</section>
+	  
+    <!------Reviews------------->
+
+<section class="review-section">
+
+    <div class="review-heading">
+        <span>Testimonials</span>
+        <h2>What Our Clients Say</h2>
+        <p>
+            Trusted by jewellery lovers across India for craftsmanship,
+            authenticity and exceptional service.
+        </p>
+    </div>
+
+    <div class="review-grid">
+
+        <div class="review-card">
+
+            <div class="review-stars">
+                ★★★★★
+            </div>
+
+            <p class="review-text">
+                The bridal set exceeded all expectations. Every detail was beautifully crafted and looked stunning on my wedding day.
+            </p>
+
+            <div class="review-user">
+                <img src="images/review1.jpg" alt="">
+                <div>
+                    <h5>Priya Sharma</h5>
+                    <span>Mumbai</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="review-card">
+
+            <div class="review-stars">
+                ★★★★★
+            </div>
+
+            <p class="review-text">
+                Excellent customer service and premium quality jewellery. The packaging itself felt luxurious and special.
+            </p>
+
+            <div class="review-user">
+                <img src="images/review2.jpg" alt="">
+                <div>
+                    <h5>Ananya Patel</h5>
+                    <span>Ahmedabad</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="review-card">
+
+            <div class="review-stars">
+                ★★★★★
+            </div>
+
+            <p class="review-text">
+                I purchased a diamond necklace as a gift. The craftsmanship and sparkle were absolutely exceptional.
+            </p>
+
+            <div class="review-user">
+                <img src="images/review3.jpg" alt="">
+                <div>
+                    <h5>Ritika Mehta</h5>
+                    <span>Delhi</span>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+ <!-------------------------------------footer starts here--------->
+	  <div class="footer">
+            <div class="container">     
+                <div class="row">                       
+                    <div class="col-lg-4 col-sm-4 col-xs-12">
+                        <div class="single_footer">
+                            <h4>Collections</h4>
+
+<ul>
+    <li><a href="#">Bridal Jewellery</a></li>
+    <li><a href="#">Gold Collection</a></li>
+    <li><a href="#">Diamond Jewellery</a></li>
+    <li><a href="#">Party Wear</a></li>
+    <li><a href="#">Luxury Sets</a></li>
+</ul>
+                        </div>
+                    </div><!--- END COL --> 
+                    <div class="col-md-4 col-sm-4 col-xs-12">
+                        <div class="single_footer single_footer_address">
+                            <h4>Quick Links</h4>
+
+<ul>
+    <li><a href="#">About Us</a></li>
+    <li><a href="#">Best Sellers</a></li>
+    <li><a href="#">New Arrivals</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Privacy Policy</a></li>
+</ul>
+                        </div>
+                    </div><!--- END COL -->
+                    <div class="col-md-4 col-sm-4 col-xs-12">
+                        <div class="single_footer single_footer_address">
+                            <h4>Subscribe today</h4>
+                            <div class="signup_form">                           
+                                <form action="#" class="subscribe">
+                                    <input type="text" class="subscribe__input" placeholder="Enter Email Address">
+                                    <button type="button" class="subscribe__btn"><i class="fas fa-paper-plane"></i></button>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="social_profile">
+                            <ul>
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+<li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li>                                <li><a href="#"><i class="fab fa-google-plus-g"></i></a></li>
+                                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                            </ul>
+                        </div>                          
+                    </div><!--- END COL -->         
+                </div><!--- END ROW --> 
+                <div class="row">
+                    <div class="col-lg-12 col-sm-12 col-xs-12">
+                        <p class="copyright">
+    Copyright © 2026
+    <a href="#">Flara Exclusive Jewellery</a>.
+    All Rights Reserved.
+</p>
+                    </div><!--- END COL -->                 
+                </div><!--- END ROW -->                 
+            </div><!--- END CONTAINER -->
+        </div>	  
+	 <!----------------------footer ends here-->
+      
+       
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) --> 
+    <script src="js/jquery-3.4.1.min.js"></script>
+
+    <!-- Include all compiled plugins (below), or include individual files as needed --> 
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap-4.4.1.js"></script>
+
+    <script>
+      function changeImage(element){
+         document.getElementById("mainProductImage").src = element.src;       
+    }
+
+</script>
+
+<script>
+
+function showConfig(id, element){
+
+    document.querySelectorAll('.config-content')
+    .forEach(content => {
+        content.classList.remove('active-config');
+    });
+
+    document.getElementById(id)
+    .classList.add('active-config');
+
+    document.querySelectorAll('.config-btn')
+    .forEach(btn => {
+        btn.classList.remove('active');
+    });
+
+    element.classList.add('active');
+
+}
+
+function openCart() {
+    document.getElementById("cartDrawer").classList.add("active");
+    document.getElementById("cartOverlay").classList.add("active");
+}
+
+function closeCart() {
+    document.getElementById("cartDrawer").classList.remove("active");
+    document.getElementById("cartOverlay").classList.remove("active");
+}
+
+</script>
+	  
+  </body>
+</html>

@@ -1,0 +1,2829 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap -->
+    <link href="css/bootstrap-4.4.1.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+	<link href="css/style.css" rel="stylesheet" type="text/css">
+    <link href="css/cart.css" rel="stylesheet" type="text/css">
+    <link href="css/all-jewel1.css" rel="stylesheet" type="text/css">
+    <link href="css/responsive.css" rel="stylesheet" type="text/css">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <title>Flara Exclusive Jewellery </title>
+
+  </head>
+  <body>
+
+<!-- ================= OFFER MARQUEE ================= -->
+
+    <section class="offer-bar">
+    <div class="offer-marquee">
+        <marquee behavior="" direction="">🎁 Flat 10% Off On Bridal Collections  &nbsp; &nbsp; &nbsp; &nbsp; 💎 Hallmarked Gold Jewellery   &nbsp; &nbsp; &nbsp; &nbsp; ✨ Free Insured Shipping Across India</marquee>
+    </div>
+
+    <div class="offer-actions">
+        <a href="#" class="offer-link">Book Appointment</a>
+        <a href="#" class="offer-link">Call Us</a>
+        <a href="#" class="offer-link">WhatsApp</a>
+
+        <a href="#" class="locate-btn">
+            <i class="fas fa-map-marker-alt"></i>
+            Locate Us
+        </a>
+    </div>
+</section>
+
+<!-- ================= NAVBAR ================= -->
+
+<div class="container-fluid p-0">
+<nav class="navbar navbar-expand-lg navbar-light mynavbar">
+
+  <!-- Logo -->
+  <a class="navbar-brand" href="#">
+    <img src="images/logo.png" class="logoimg" alt="Logo">
+  </a>
+
+  <!-- Mobile Toggle -->
+  <button class="navbar-toggler" type="button"
+          data-toggle="collapse"
+          data-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation">
+
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <!-- Navbar Content -->
+  <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+<ul class="navbar-nav mx-auto">
+
+  <!-- Home -->
+  <li class="nav-item active">
+    <a class="nav-link" href="index.html">Home</a>
+  </li>
+
+  <!-- Jewellery Dropdown -->
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle"
+       href="#"
+       id="jewelleryMenu"
+       role="button"
+       data-toggle="dropdown">
+      Jewellery
+    </a>
+    <div class="dropdown-menu" aria-labelledby="jewelleryMenu">
+      <a class="dropdown-item" href="all-jewellery.html">All Jewellery</a>
+        <a class="dropdown-item" href="#">Rings</a>
+      <a class="dropdown-item" href="#">Necklaces</a>
+      <a class="dropdown-item" href="#">Earrings</a>
+      <a class="dropdown-item" href="#">Bracelets</a>
+    </div>
+  </li>
+
+  <!-- Collections Dropdown -->
+  <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle"
+       href="#"
+       id="collectionsMenu"
+       role="button"
+       data-toggle="dropdown">
+      Collections
+    </a>
+    <div class="dropdown-menu" aria-labelledby="collectionsMenu">
+      <a class="dropdown-item" href="#">Bridal Collection</a>
+      <a class="dropdown-item" href="#">Festive Collection</a>
+      <a class="dropdown-item" href="#">Daily Wear</a>
+      <a class="dropdown-item" href="#">Luxury Collection</a>
+    </div>
+  </li>
+
+  <!-- Gifts Dropdown -->
+  <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle"
+       href="#"
+       id="giftsMenu"
+       role="button"
+       data-toggle="dropdown">
+      Gifts
+    </a>
+    <div class="dropdown-menu" aria-labelledby="giftsMenu">
+      <a class="dropdown-item" href="#">For Her</a>
+      <a class="dropdown-item" href="#">For Him</a>
+      <a class="dropdown-item" href="#">Anniversary Gifts</a>
+      <a class="dropdown-item" href="#">Wedding Gifts</a>
+    </div>
+  </li>
+
+  <!-- Offers Dropdown -->
+  <li class="nav-item dropdown">
+    <a class="nav-link dropdown-toggle"
+       href="#"
+       id="offersMenu"
+       role="button"
+       data-toggle="dropdown">
+      Offers
+    </a>
+    <div class="dropdown-menu" aria-labelledby="offersMenu">
+      <a class="dropdown-item" href="#">New Arrivals</a>
+      <a class="dropdown-item" href="#">Best Sellers</a>
+      <a class="dropdown-item" href="#">Special Discounts</a>
+    </div>
+  </li>
+
+  <!-- Rate -->
+  <li class="nav-item">
+    <a class="nav-link" href="#">Rate</a>
+  </li>
+
+  <!-- Contact Us -->
+  <li class="nav-item">
+    <a class="nav-link" href="contactus.html">Contact Us</a>
+  </li>
+
+</ul>
+
+<!-- Search + Icons -->
+<form class="form-inline my-2 my-lg-0">
+
+    <input class="form-control mr-sm-2"
+           type="search"
+           placeholder="Search">
+
+    <button class="btn my-2 my-sm-0 jewel-btn-gold jewel-btn-search" style="background-color: #dcaf61;"
+            type="submit">
+        Search
+    </button>
+
+    <!-- Wishlist -->
+    <a href="wishlist.html" class="nav-icon-btn ml-3"
+    onclick="openWishlist(); return false;">
+        <i class="bi bi-heart"></i>
+        <span class="cart-count">3</span>
+    </a>
+
+    <!-- Cart -->
+    <a href="cart-drawer.html" class="nav-icon-btn ml-2"
+    onclick="openCart(); return false;">
+        <i class="bi bi-bag"></i>
+        <span class="cart-count">2</span>
+    </a>
+
+    <!-- User Profile -->
+<a href="profile.html" class="nav-icon-btn ml-2">
+    <i class="bi bi-person-fill"></i>
+</a>
+
+</form>
+
+  </div>
+</nav>
+
+<!------------ CART-DRAWER----------->
+
+<!-- OVERLAY -->
+<div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+
+<!-- CART DRAWER -->
+<div class="cart-drawer" id="cartDrawer">
+
+    <!-- HEADER -->
+    <div class="cart-header">
+
+        <h3>
+            Your Cart
+            <span class="cart-count">1</span>
+        </h3>
+
+        <button class="cart-close" onclick="closeCart()">
+            <i class="bi bi-x-lg"></i>
+        </button>
+
+    </div>
+
+    <!-- BODY -->
+    <div class="cart-body">
+
+        <!-- LEFT -->
+        <div class="cart-left">
+
+            <div class="cart-item">
+
+                <img src="images/bestsell1.webp"
+                     class="cart-product-img"
+                     alt="">
+
+                <div class="cart-item-info">
+
+                    <h5>Golden Kerala Necklace Set</h5>
+
+                    <div class="cart-meta">
+                        <span>22KT Pure Gold</span>
+                    </div>
+
+                    <div class="cart-meta">
+                        Purity: Gold
+                    </div>
+
+                    <div class="cart-price-area">
+
+                        <div>
+                            <span class="old-price">
+                                ₹89,999
+                            </span>
+
+                            <h4 class="new-price">
+                                ₹85,000
+                            </h4>
+                        </div>
+
+                        <div class="qty-box">
+
+                            <button>-</button>
+
+                            <span>1</span>
+
+                            <button>+</button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT -->
+        <div class="cart-right">
+
+            <h4 class="recommend-title">
+                Complete Your Look
+            </h4>
+
+            <!-- PRODUCT -->
+            <div class="recommend-item">
+
+                <img src="images/jewel5.jpg">
+
+                <div>
+
+                    <h6>
+                        Eternity Band Diamond Ring
+                    </h6>
+
+                    <div class="recommend-price">
+                        ₹36,500
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="recommend-item">
+
+                <img src="images/jewel4.jpg">
+
+                <div>
+
+                    <h6>
+                        Twisted Rope Gold Bangle Pair
+                    </h6>
+
+                    <div class="recommend-price">
+                        ₹28,000
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="recommend-item">
+
+                <img src="images/jewel8.jpg">
+
+                <div>
+
+                    <h6>
+                        Solitaire Diamond Pendant
+                    </h6>
+
+                    <div class="recommend-price">
+                        ₹62,500
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="cart-footer">
+
+        <div class="total-box">
+
+            <div>
+
+                <h5>Total</h5>
+
+                <small>
+                    You saved ₹4,999
+                </small>
+
+            </div>
+
+            <h3>
+                ₹85,000
+            </h3>
+
+        </div>
+
+        <button class="checkout-btn" onclick="window.location.href='checkout1.html'">
+            Secure Checkout
+        </button>
+
+    </div>
+
+</div>
+<!------------ CART-DRAWER ENDS HERE ----------->
+<!------------ WHISLIST-DRAWER----------->
+
+<div class="wishlist-overlay" id="wishlistOverlay" onclick="closeWishlist()"></div>
+
+<div class="wishlist-drawer" id="wishlistDrawer">
+
+    <div class="wishlist-header">
+
+        <h3>
+            Wishlist
+            <span class="wishlist-count">3</span>
+        </h3>
+
+        <button class="wishlist-close"
+                onclick="closeWishlist()">
+            <i class="bi bi-x-lg"></i>
+        </button>
+
+    </div>
+
+    <div class="wishlist-body">
+
+        <!-- Item 1 -->
+        <div class="wishlist-item">
+
+            <img src="images/party9.jpg"
+                 class="wishlist-img">
+
+            <div class="wishlist-info">
+
+                <h5>Ornate American Diamond Party Set</h5>
+
+                <div class="wishlist-price">
+                    ₹1,57,999
+                </div>
+
+                <button class="wishlist-cart-btn">
+                    Add To Bag
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Item 2 -->
+        <div class="wishlist-item">
+
+            <img src="images/bestsell4.jpg"
+                 class="wishlist-img">
+
+            <div class="wishlist-info">
+
+                <h5>Royal Heritage Gold Bangles</h5>
+
+                <div class="wishlist-price">
+                    ₹45,500
+                </div>
+
+                <button class="wishlist-cart-btn">
+                    Add To Bag
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Item 3 -->
+        <div class="wishlist-item">
+
+            <img src="images/jewel3.jpg"
+                 class="wishlist-img">
+
+            <div class="wishlist-info">
+
+                <h5>Regal Ruby Drop Earrings</h5>
+
+                <div class="wishlist-price">
+                    ₹18,999
+                </div>
+
+                <button class="wishlist-cart-btn">
+                    Add To Bag
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="wishlist-footer">
+
+        <a href="#"
+           class="wishlist-view-btn">
+            View Full Wishlist
+        </a>
+
+    </div>
+
+</div>
+
+<!------------ WISHLIST ENDS HERE ----------->
+
+<!-- OFFER MODAL -->
+
+<div class="modal fade " id="welcomeModal" tabindex="-1" role="dialog">
+
+  <div class="modal-dialog modal-dialog-centered" role="document">
+
+    <div class="modal-content offer-modal modal-container">
+
+      <!-- Close Button -->
+
+      <button type="button"
+              class="close offer-close"
+              data-dismiss="modal">
+
+        <span>&times;</span>
+
+      </button>
+
+      <!-- Modal Body -->
+
+      <div class="modal-body text-center p-5">
+
+        <!-- Logo -->
+
+        <img src="images/logo.png"
+             width="110"
+             class="mb-3">
+
+        <!-- Brand -->
+
+        <h5 class="offer-brand">
+          Flara Exclusive Jewellery
+        </h5>
+
+        <!-- Offer -->
+
+        <h2 class="offer-text mt-3">Flat 30% OFF</h2>
+        <h5 class="offer-subtitle">On Bridal & Diamond Collections</h5>
+
+        <!-- Buttons -->
+
+        <div class="mt-4">
+          <button type="button "  class="jewel-btn-outline-gold-modal px-4 py-2">Claim Offer</button>
+          <button type="button" class="btn btn-outline-dark px-4 py-2" data-dismiss="modal" style="font-size: 1.05rem; letter-spacing: 0.18em;">Maybe Later </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- ================= CAROUSEL ================= -->
+
+  <div id="myCarousel"
+       class="carousel slide carousel-fade"
+       data-ride="carousel">
+
+    <!-- Indicators -->
+    <ol class="carousel-indicators">
+
+      <li data-target="#myCarousel"
+          data-slide-to="0"
+          class="active"></li>
+
+      <li data-target="#myCarousel"
+          data-slide-to="1"></li>
+
+      <li data-target="#myCarousel"
+          data-slide-to="2"></li>
+
+      <li data-target="#myCarousel"
+          data-slide-to="3"></li>
+
+      <li data-target="#myCarousel"
+          data-slide-to="4"></li>
+
+    </ol>
+
+    <!-- Slides -->
+    <div class="carousel-inner">
+
+      <div class="carousel-item active">
+  <img src="images/jewelhero.jpg"
+       class="d-block w-100"
+       alt="Hero-slide">
+  <div class="hero-overlay">
+    <p class="hero-brand">MAISON FLARA — EST. 1924</p>
+    <h1 class="hero-heading">
+      Adorn the <span class="hero-italic">extraordinary</span>
+    </h1>
+    <p class="hero-sub">
+      A private atelier of rare diamonds, 22-karat gold, and heirloom<br>
+      craftsmanship — designed to be inherited, never replaced.
+    </p>
+    <div class="hero-buttons">
+      <a href="#" class="jewel-btn-gold">EXPLORE COLLECTION</a>
+      <a href="#" class="jewel-btn-outline-gold">OUR HERITAGE</a>
+    </div>
+  </div>
+</div>
+
+      <div class="carousel-item">
+  <img src="images/slide1.jpg"
+       class="d-block w-100"
+       alt="Slide 2">
+
+</div>
+
+<div class="carousel-item">
+  <img src="images/slide2.jpg"
+       class="d-block w-100"
+       alt="Slide 3">
+    <div class="silver-content">
+    <a href="diamond.html" class="btn-white-round1">
+        Explore Now
+    </a>
+    </div>
+
+</div>
+
+     <div class="carousel-item">
+  <img src="images/slide3.jpg"
+       class="d-block w-100"
+       alt="Slide 4">
+    <div class="gold-content">
+    <a href="gold.html" class="jewel-btn-gold" style="border-radius: 5px;">
+        Shop Now
+    </a>
+    </div>
+</div>
+
+     <div class="carousel-item">
+  <img src="images/slide4.jpg"
+       class="d-block w-100"
+       alt="Slide 4">
+</div>
+
+    </div>
+
+    <!-- Controls -->
+
+    <a class="carousel-control-prev"
+       href="#myCarousel"
+       role="button"
+       data-slide="prev">
+
+      <span class="carousel-control-prev-icon"></span>
+    </a>
+
+    <a class="carousel-control-next"
+       href="#myCarousel"
+       role="button"
+       data-slide="next">
+
+      <span class="carousel-control-next-icon"></span>
+    </a>
+
+  </div>
+</div>
+
+<!----End of CAROUSEL-------------->
+
+<!--About Us ------>
+ <section class="about-luxury-section">
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- LEFT IMAGE -->
+            <div class="col-lg-5">
+
+                <div class="about-image-wrapper">
+
+                    <div class="gold-frame"></div>
+
+                    <img src="images/necklace.jpg"
+                         alt="Flara Jewellery"
+                         class="about-image">
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT CONTENT -->
+            <div class="col-lg-7">
+
+                <div class="about-content">
+
+                    <span class="about-tag">
+                        — ABOUT FLARA
+                    </span>
+
+                    <h2 class="about-title">
+                        Timeless Elegance <span>Crafted To Shine</span>
+                    </h2>
+
+                    <p class="about-text">
+                        Flara Exclusive Jewellery is built on a vision to bring
+                        timeless elegance into modern lifestyles. Every piece is
+                        thoughtfully crafted to celebrate individuality,
+                        confidence, and refined beauty.
+                    </p>
+
+                    <p class="about-text">
+                        Using premium materials and exceptional craftsmanship,
+                        our collections blend everyday sophistication with
+                        occasion-ready luxury. Rooted in trust, quality, and
+                        attention to detail, Flara creates jewellery that feels
+                        as extraordinary as it looks.
+                    </p>
+
+                    <a href="#" class="about-btn">
+                        DISCOVER OUR STORY
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-----End of About Us------->
+
+       <!--Best Seller Part -->
+<div class="bestseller-section">
+
+    <div class="container-fluid px-5">
+
+        <div class="bestseller-wrapper">
+            <h2 class="about-title"> Best <span>Sellers</span> </h2>
+            <p class="about-text" style="font-size: 22px;">Our finest creations, chosen and cherished by customers.</p>
+            <br>
+
+          <div class="bestseller-slider-wrapper">
+
+    <!-- LEFT ARROW -->
+        <button class="slider-arrow slider-prev" onclick="scrollBestSeller(-320)">
+        <i class="bi bi-chevron-left"></i>
+        </button>
+
+    <!-- PRODUCTS -->
+    <div class="bestseller-slider" id="bestSellerRow">
+
+                        <!-- Product 1 -->
+                <div class="slider-item">
+                    <a href="product.html" class="product-link">
+
+                        <div class="product-card">
+
+                            <div class="product-image-wrap">
+
+                                <div class="product-tag">
+                                    Necklaces
+                                </div>
+
+                                <div class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </div>
+
+                                <img src="images/bestsell1.webp"
+                                     class="card-img-top"
+                                     alt="">
+
+                                <div class="product-overlay">
+
+                                    <button class="product-overlay-btn">
+                                        Add To Bag
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <div class="product-name-price">
+
+                                    <h4 class="product-name">
+                                        Golden Kerala Necklace Set
+                                    </h4>
+
+                                    <span class="product-price">
+                                        ₹48,000
+                                    </span>
+
+                                </div>
+
+                                <div class="product-footer-info">
+
+                                    <div class="product-meta">
+                                        22K Gold · Traditional
+                                    </div>
+
+                                    <div class="product-rating">
+                                        <span class="rating-text">(3.0)</span>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="slider-item">
+                    <a href="product.html" class="product-link">
+
+                        <div class="product-card">
+
+                            <div class="product-image-wrap">
+
+                                <div class="product-tag">
+                                    Earrings
+                                </div>
+
+                                <div class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </div>
+
+                                <img src="images/bestsell2.webp"
+                                     class="card-img-top"
+                                     alt="">
+
+                                <div class="product-overlay">
+
+                                    <button class="product-overlay-btn">
+                                        Add To Bag
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <div class="product-name-price">
+
+                                    <h4 class="product-name">
+                                        Royal Peacock Stone Earrings
+                                    </h4>
+
+                                    <span class="product-price">
+                                        ₹39,999
+                                    </span>
+
+                                </div>
+
+                                <div class="product-footer-info">
+
+                                    <div class="product-meta">
+                                        Gold Plated · Stones
+                                    </div>
+
+                                    <div class="product-rating">
+                                        <span class="rating-text">(4.5)</span>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="slider-item">
+                    <a href="product.html" class="product-link">
+
+                        <div class="product-card">
+
+                            <div class="product-image-wrap">
+
+                                <div class="product-tag">
+                                    Necklaces
+                                </div>
+
+                                <div class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </div>
+
+                                <img src="images/bestsell3.jpeg"
+                                     class="card-img-top"
+                                     alt="">
+
+                                <div class="product-overlay">
+
+                                    <button class="product-overlay-btn">
+                                        Add To Bag
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <div class="product-name-price">
+
+                                    <h4 class="product-name">
+                                        Golden Floral Necklace Set
+                                    </h4>
+
+                                    <span class="product-price">
+                                        ₹52,000
+                                    </span>
+
+                                </div>
+
+                                <div class="product-footer-info">
+
+                                    <div class="product-meta">
+                                        22K Gold · Floral
+                                    </div>
+
+                                    <div class="product-rating">
+                                        <span class="rating-text">(4.7)</span>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="slider-item">
+                    <a href="product.html" class="product-link">
+
+                        <div class="product-card">
+
+                            <div class="product-image-wrap">
+
+                                <div class="product-tag">
+                                    Bangles
+                                </div>
+
+                                <div class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </div>
+
+                                <img src="images/bestsell4.jpg"
+                                     class="card-img-top"
+                                     alt="">
+
+                                <div class="product-overlay">
+
+                                    <button class="product-overlay-btn">
+                                        Add To Bag
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <div class="product-name-price">
+
+                                    <h4 class="product-name">
+                                        Royal Heritage Gold Bangles
+                                    </h4>
+
+                                    <span class="product-price">
+                                        ₹45,500
+                                    </span>
+
+                                </div>
+
+                                <div class="product-footer-info">
+
+                                    <div class="product-meta">
+                                        22K Gold · Bridal
+                                    </div>
+
+                                    <div class="product-rating">
+                                        <span class="rating-text">(4.8)</span>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="slider-item">
+                    <a href="product.html" class="product-link">
+
+                        <div class="product-card">
+
+                            <div class="product-image-wrap">
+
+                                <div class="product-tag">
+                                    Emerald Set
+                                </div>
+
+                                <div class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </div>
+
+                                <img src="images/bridal5.webp"
+                                     class="card-img-top"
+                                     alt="">
+
+                                <div class="product-overlay">
+
+                                    <button class="product-overlay-btn">
+                                        Add To Bag
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <div class="product-name-price">
+
+                                    <h4 class="product-name">
+                                        Royal Diamond Emerald Set
+                                    </h4>
+
+                                    <span class="product-price">
+                                        ₹45,500
+                                    </span>
+
+                                </div>
+
+                                <div class="product-footer-info">
+
+                                    <div class="product-meta">
+                                        22K Gold · Bridal
+                                    </div>
+
+                                    <div class="product-rating">
+                                        <span class="rating-text">(5.0)</span>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+                </div>
+                <!-- Product 6 -->
+<div class="slider-item">
+    <a href="product.html" class="product-link">
+
+        <div class="product-card">
+
+            <div class="product-image-wrap">
+
+                <div class="product-tag">
+                    Bridal
+                </div>
+
+                <div class="wishlist-btn">
+                    <i class="bi bi-heart"></i>
+                </div>
+
+                <img src="images/bestsell6.jpg"
+                     class="card-img-top"
+                     alt="">
+
+                <div class="product-overlay">
+
+                    <button class="product-overlay-btn">
+                        Add To Bag
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="product-info">
+
+                <div class="product-name-price">
+
+                    <h4 class="product-name">
+                        Elegant Royal Pearl Bridal Set
+                    </h4>
+
+                    <span class="product-price">
+                        ₹1,24,999
+                    </span>
+
+                </div>
+
+                <div class="product-footer-info">
+
+                    <div class="product-meta">
+                        Pearl · Floral
+                    </div>
+
+                    <div class="product-rating">
+                        <span class="rating-text">(4.5)</span>
+                        <i class="bi bi-star-fill"></i>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </a>
+</div>
+                <!-- Product 7 -->
+                <div class="slider-item">
+                    <a href="product.html" class="product-link">
+
+                        <div class="product-card">
+
+                            <div class="product-image-wrap">
+
+                                <div class="product-tag">
+                                    Earrings
+                                </div>
+
+                                <div class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </div>
+
+                                <img src="images/bestsell7.jpg"
+                                     class="card-img-top"
+                                     alt="">
+
+                                <div class="product-overlay">
+
+                                    <button class="product-overlay-btn">
+                                        Add To Bag
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <div class="product-name-price">
+
+                                    <h4 class="product-name">
+                                        Royal Peacock Stone Earrings
+                                    </h4>
+
+                                    <span class="product-price">
+                                        ₹39,999
+                                    </span>
+
+                                </div>
+
+                                <div class="product-footer-info">
+
+                                    <div class="product-meta">
+                                        Gold Plated · Stones
+                                    </div>
+
+                                    <div class="product-rating">
+                                        <span class="rating-text">(4.5)</span>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="slider-item">
+                    <a href="product.html" class="product-link">
+
+                        <div class="product-card">
+
+                            <div class="product-image-wrap">
+
+                                <div class="product-tag">
+                                    Necklaces
+                                </div>
+
+                                <div class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </div>
+
+                                <img src="images/bestsell8.jpg"
+                                     class="card-img-top"
+                                     alt="">
+
+                                <div class="product-overlay">
+
+                                    <button class="product-overlay-btn">
+                                        Add To Bag
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <div class="product-name-price">
+
+                                    <h4 class="product-name">
+                                        Golden Floral Necklace Set
+                                    </h4>
+
+                                    <span class="product-price">
+                                        ₹52,000
+                                    </span>
+
+                                </div>
+
+                                <div class="product-footer-info">
+
+                                    <div class="product-meta">
+                                        22K Gold · Floral
+                                    </div>
+
+                                    <div class="product-rating">
+                                        <span class="rating-text">(4.7)</span>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="slider-item">
+                    <a href="product.html" class="product-link">
+
+                        <div class="product-card">
+
+                            <div class="product-image-wrap">
+
+                                <div class="product-tag">
+                                    Bangles
+                                </div>
+
+                                <div class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </div>
+
+                                <img src="images/bestsell9.jpg"
+                                     class="card-img-top"
+                                     alt="">
+
+                                <div class="product-overlay">
+
+                                    <button class="product-overlay-btn">
+                                        Add To Bag
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <div class="product-name-price">
+
+                                    <h4 class="product-name">
+                                        Royal Heritage Gold Bangles
+                                    </h4>
+
+                                    <span class="product-price">
+                                        ₹45,500
+                                    </span>
+
+                                </div>
+
+                                <div class="product-footer-info">
+
+                                    <div class="product-meta">
+                                        22K Gold · Bridal
+                                    </div>
+
+                                    <div class="product-rating">
+                                        <span class="rating-text">(4.8)</span>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="slider-item">
+                    <a href="product.html" class="product-link">
+
+                        <div class="product-card">
+
+                            <div class="product-image-wrap">
+
+                                <div class="product-tag">
+                                    Emerald Set
+                                </div>
+
+                                <div class="wishlist-btn">
+                                    <i class="bi bi-heart"></i>
+                                </div>
+
+                                <img src="images/bestsell10.jpg"
+                                     class="card-img-top"
+                                     alt="">
+
+                                <div class="product-overlay">
+
+                                    <button class="product-overlay-btn">
+                                        Add To Bag
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                            <div class="product-info">
+
+                                <div class="product-name-price">
+
+                                    <h4 class="product-name">
+                                        Royal Diamond Emerald Set
+                                    </h4>
+
+                                    <span class="product-price">
+                                        ₹45,500
+                                    </span>
+
+                                </div>
+
+                                <div class="product-footer-info">
+
+                                    <div class="product-meta">
+                                        22K Gold · Bridal
+                                    </div>
+
+                                    <div class="product-rating">
+                                        <span class="rating-text">(5.0)</span>
+                                        <i class="bi bi-star-fill"></i>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </a>
+                </div>
+
+            </div>
+
+                <button class="slider-arrow slider-next"
+            onclick="scrollBestSeller(320)">
+        <i class="bi bi-chevron-right"></i>
+    </button>
+
+                <div class="text-center mt-5">
+                  <a href="#" class="btn jewel-btn-gold">
+                View More
+                  </a>
+                </div>
+
+        </div>
+
+
+    </div>
+
+</div>
+</div>
+<!--Best Seller Part Ends Here-->
+
+<!-- ================= Category ================= -->
+
+<section class="category-section">
+
+    <div class="container">
+
+        <div class="category-header">
+
+            <div>
+                <h2 class="about-title" style="color:#1A0E0C;">
+                    Browse By <span>Category</span>
+                </h2>
+
+                <p class="category-subtitle">
+                    Discover exquisite jewellery crafted for every style and occasion.
+                </p>
+            </div>
+
+            <a href="#" class="btn-white-round">
+                View All <i class="bi bi-arrow-right"></i>
+            </a>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-lg-2 col-md-4 col-6">
+                <a href="#" class="category-card">
+                    <img src="images/category1.jpg" alt="">
+                    <h5>Pendants</h5>
+                </a>
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6">
+                <a href="#" class="category-card">
+                    <img src="images/category2.jpg" alt="">
+                    <h5>Mangalsutra</h5>
+                </a>
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6">
+                <a href="#" class="category-card">
+                    <img src="images/category3.jpg" alt="">
+                    <h5>Bracelets</h5>
+                </a>
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6">
+                <a href="#" class="category-card">
+                    <img src="images/category4.jpg" alt="">
+                    <h5>Earrings</h5>
+                </a>
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6">
+                <a href="#" class="category-card">
+                    <img src="images/category5.jpg" alt="">
+                    <h5>Chains</h5>
+                </a>
+            </div>
+
+            <div class="col-lg-2 col-md-4 col-6">
+                <a href="#" class="category-card">
+                    <img src="images/category6.jpg" alt="">
+                    <h5>Necklaces</h5>
+                </a>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- ================= Category Ends here ================= -->
+
+<!-- ================= TRENDING COLLECTIONS ================= -->
+
+<section class="trending-section">
+
+    <div class="container">
+
+        <div class="trending-heading">
+            <h2>Trending Now</h2>
+            <p>Jewellery pieces capturing attention this season.</p>
+        </div>
+
+        <div class="trending-grid">
+
+            <div class="trend-card">
+                <img src="images/trend1.jpg" alt="">
+                <div class="trend-content">
+                    <h4>Heritage Gold</h4>
+                    <p>Timeless temple jewellery inspired by heritage and devotion.</p>
+                </div>
+            </div>
+
+            <div class="trend-card">
+                <img src="images/trend2.jpg" alt="">
+                <div class="trend-content">
+                    <h4>Gift of Elegance</h4>
+                    <p>Elegant pieces curated for meaningful celebrations and moments.</p>
+                </div>
+            </div>
+
+            <div class="trend-card">
+                <img src="images/trend3.jpg" alt="">
+                <div class="trend-content">
+                    <h4>Modern Muse</h4>
+                    <p>Contemporary designs crafted with artistic precision and grace.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= TRENDING COLLECTIONS ENDS HERE================= -->
+
+    <!-- PROMO BANNER -->
+
+<!-- ================= SHOP BY COLLECTION ================= -->
+
+<div class="collection-section">
+    <div class="container-fluid px-5 pt-0">
+
+        <!-- Bridal Collection -->
+<div class="collection-wrapper mb-5">
+     <!-- PROMO BANNER -->
+    <section class="promo-banner">
+
+        <div class="promo-content">
+
+            <span>BRIDAL COLLECTION</span>
+
+            <h2>
+                Jewellery For Your Perfect Day
+            </h2>
+
+            <a href="#" class="jewel-btn-gold">
+                Explore Collection
+            </a>
+
+        </div>
+    </section>
+
+    <div class="row gx-4">
+
+        <!-- Card 1 -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Bridal</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/bridal1.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Maharani Gold Temple Bridal Set</h4>
+                            <span class="product-price">₹89,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">22K Gold · Bridal</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.8)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Bridal</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/bridal2.webp" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Emerald Diamond Pearl Luxe Collection</h4>
+                            <span class="product-price">₹1,07,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Pearl · Emerald</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Bridal</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/bridal4.webp" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Heritage Gold Floral Wedding Set</h4>
+                            <span class="product-price">₹1,24,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">22K Gold · Floral</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Bridal</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/bridal6.webp" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Royal Kundan Wedding Necklace</h4>
+                            <span class="product-price">₹1,57,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Kundan · Bridal</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Bridal</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/bridal8.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Bridal Amethyst & Diamond Set</h4>
+                            <span class="product-price">₹89,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Diamond · Bridal</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.8)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Bridal</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/bridal9.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Ruby Studded Gold Bridal Set</h4>
+                            <span class="product-price">₹1,07,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">22k · Gold</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Featured Bridal Banner -->
+        <div class="col-md-6 mb-4">
+            <div class="featured-bridal-banner">
+                <img src="images/bridalfeature.jpg" alt="Featured Bridal Collection">
+                <div class="featured-overlay">
+                    <span class="featured-tag">Exclusive Bridal Collection</span>
+                    <h2>Royal Wedding Jewellery</h2>
+                    <p>Discover handcrafted bridal masterpieces designed for your most memorable moments.</p>
+                    <a href="product.html" class="featured-btn">Explore Collection</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Bridal</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/bridal12.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Antique Kundan Gold Bridal Set</h4>
+                            <span class="product-price">₹89,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">22K Gold · Bridal</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.8)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Bridal</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/bridal11.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Traditional Rajasthani Gold Choker Set</h4>
+                            <span class="product-price">₹1,07,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">22k Gold · Traditional</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Bridal</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/bridal13.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Elegant Royal Pearl Polki Bridal Set</h4>
+                            <span class="product-price">₹1,24,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Pearl · Floral</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Bridal</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/bridal14.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Ornate Gold Kundan Bridal Set</h4>
+                            <span class="product-price">₹1,57,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Kundan · Bridal</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+    </div>
+
+</div>
+
+        <!-- Party Collection -->
+
+<div class="collection-wrapper mb-5">
+         <!-- PROMO BANNER -->
+    <section class="promo-banner1">
+
+        <div class="promo-content">
+
+            <span>PARTY COLLECTION</span>
+
+            <h2>
+                Jewellery That Owns The Spotlight
+            </h2>
+
+            <a href="#" class="jewel-btn-gold">
+                Explore Collection
+            </a>
+
+        </div>
+    </section>
+
+    <!-- ================= ROW 1 ================= -->
+
+    <div class="row gx-4">
+
+                <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Party</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/party1.webp" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Royal Crystal Diamond Cascade Set</h4>
+                            <span class="product-price">₹1,57,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Crystal · Party</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Party</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/party2.webp" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Elegant Floral Diamond Elegance Set</h4>
+                            <span class="product-price">₹1,57,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Diamond · Floral</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Party</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/party3.webp" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Ruby Royale Statement Collection</h4>
+                            <span class="product-price">₹1,57,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Red Elegance · Party</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+
+               <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Party</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/party4.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Royal Crystal Floral Choker Set</h4>
+                            <span class="product-price">₹1,57,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Crystal · Floral</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+
+    </div>
+
+    <!-- ================= ROW 2 ================= -->
+
+    <div class="row gx-4">
+
+        <!-- Featured Banner -->
+
+        <div class="col-md-6 mb-4">
+            <div class="featured-bridal-banner">
+                <img src="images/partyfeature1.jpg" alt="Featured Party Collection">
+                <div class="featured-overlay">
+                    <span class="featured-tag">Exclusive Party Collection</span>
+                    <h2>Luxury Evening Jewellery</h2>
+                    <p> Discover dazzling statement pieces crafted to elevate every celebration, gala, and special occasion.</p>
+                    <a href="product.html" class="featured-btn">Explore Collection</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Product 5 -->
+
+                <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Party</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/party5.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Silver Plated Pink Diamond Set</h4>
+                            <span class="product-price">₹1,57,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Silver · Pink Diamond</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+
+        <!-- Product 6 -->
+
+                <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Party</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/party6.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Lunaria Sea Green Diamond Jewellery</h4>
+                            <span class="product-price">₹1,57,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Lunaria Sea Green · Diamond</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+
+    </div>
+
+    <!-- ================= ROW 3 ================= -->
+
+    <div class="row gx-4">
+
+                <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Party</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/party7.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Rose Gold Plated American Diamond Set</h4>
+                            <span class="product-price">₹1,57,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Rose Gold · American Diamond</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+
+               <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Party</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/party8.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Luxury Peacock Design Diamond Set</h4>
+                            <span class="product-price">₹1,57,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Kundan · Party</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Party</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/party9.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Ornate American Diamond Party Set</h4>
+                            <span class="product-price">₹1,57,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Diamond · Party</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+
+                <div class="col-lg-3 col-md-6 mb-4">
+            <a href="product.html" class="product-link">
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <div class="product-tag">Party</div>
+                        <div class="wishlist-btn"><i class="bi bi-heart"></i></div>
+                        <img src="images/party10.jpg" class="card-img-top" alt="">
+                        <div class="product-overlay">
+                            <button class="product-overlay-btn">Add To Bag</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name-price">
+                            <h4 class="product-name">Green Elegant Emerald Diamond Set</h4>
+                            <span class="product-price">₹1,57,999</span>
+                        </div>
+                        <div class="product-footer-info">
+                            <div class="product-meta">Emerald · Party</div>
+                            <div class="product-rating">
+                                <span class="rating-text">(4.5)</span>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+
+    </div>
+
+</div>
+
+    </div>
+
+</div> 
+
+<!---Shop By Collection Ends here ------------->
+
+<!---3D Coverflow Slider------------->
+
+<section class="jewel-showcase">
+
+    <div class="showcase-heading">
+
+    <h2>
+        Styling With <span>Diamonds</span>
+    </h2>
+
+    <p>
+        Discover elegant ways to pair timeless diamond jewellery
+        for celebrations, weddings and everyday luxury.
+    </p>
+
+</div>
+
+    <div class="coverflow-container">
+
+        <button class="cover-btn prev-btn">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+
+        <div class="coverflow">
+
+            <div class="card active">
+                <img src="images/diamond1.jpg" alt="">
+            </div>
+
+            <div class="card">
+                <img src="images/diamond2.jpg" alt="">
+            </div>
+
+            <div class="card">
+                <img src="images/diamond3.jpg" alt="">
+            </div>
+
+            <div class="card">
+                <img src="images/diamond4.jpg" alt="">
+            </div>
+
+            <div class="card">
+                <img src="images/diamond5.jpg" alt="">
+            </div>
+            
+
+        </div>
+
+        <button class="cover-btn next-btn">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+
+    </div>
+
+</section>
+
+<!---"Gifts For Him" section------------->
+
+<section class="gift-banner">
+
+    <div class="gift-top">
+
+        <div class="container">
+
+            <div class="gift-content">
+
+                <div class="gift-title-row">
+                    <h2>Gifts For <span>Him</span></h2>
+
+                    <span class="gift-badge">
+                        ✨ Curated Luxury Picks
+                    </span>
+                </div>
+
+                <p>
+                    Celebrate milestones, achievements and special moments
+                    with jewellery crafted for the modern gentleman.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="container">
+
+        <div class="gift-cards">
+
+            <div class="gift-card">
+                <img src="images/him-ring.jpg">
+
+                <div class="gift-card-text">
+                    Signature Rings
+                </div>
+            </div>
+
+            <div class="gift-card">
+                <img src="images/him-chain.jpg">
+
+                <div class="gift-card-text">
+                    Chains & Pendants
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!---HOUSE OF FLARA ------------->
+
+<section class="house-luxury-section">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- IMAGE -->
+            <div class="col-lg-7">
+
+                <div class="house-image-wrapper parallax-house">
+
+                    <div class="gold-frame"></div>
+
+                    <img src="images/flarahouse1.jpg"
+                         alt="House of Flara"
+                         class="house-image" id="houseImage">
+
+                </div>
+
+            </div>
+
+            <!-- CONTENT -->
+            <div class="col-lg-5">
+
+                <div class="house-content">
+
+                    <span class="house-tag">
+                        THE HOUSE OF FLARA
+                    </span>
+
+                    <h2 class="house-title">
+                        A Legacy of
+                        <span>Timeless Elegance</span>
+                    </h2>
+
+                    <p class="house-text">
+                        At House of Flara, jewellery is more than an ornament—
+                        it is a symbol of heritage, celebration and connection.
+                        Inspired by timeless craftsmanship and contemporary
+                        elegance, every creation is designed to become a
+                        cherished part of life's most meaningful moments.
+                    </p>
+
+                    <a href="#" class="house-btn">
+                        Discover Our Story
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="craftsmanship-section">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <!-- CONTENT LEFT -->
+
+            <div class="col-lg-5">
+
+                <div class="craft-content">
+
+                    <span class="craft-tag">
+                        HERITAGE TO HERILOOM
+                    </span>
+
+                    <h2 class="craft-title">
+                    Handcrafted To <span> Perfection</span>
+                    </h2>
+
+                    <p class="craft-text">
+                        Every Flara creation begins as an idea and evolves through
+                        the hands of master artisans. From selecting the finest
+                        gemstones to perfecting intricate details, each piece
+                        reflects generations of craftsmanship and unwavering
+                        dedication.
+                    </p>
+
+                    <a href="#" class="jewel-btn-gold">
+                        Shop Now
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- IMAGE RIGHT -->
+
+            <div class="col-lg-7">
+
+                <div class="craft-image-wrapper parallax-craft">
+
+                    <div class="gold-frame-right"></div>
+
+                    <img src="images/flarahouse2.jpg"
+                         alt="Flara Craftsmanship"
+                         class="craft-image"  id="craftImage">
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="flara-story-image-section parallax-story">
+
+    <div class="container-fluid px-0">
+
+        <img src="images/flarahouse3.jpg"
+             alt="Flara Heritage"
+             class="flara-story-image" id="storyImage">
+
+    </div>
+
+</section>
+
+  <!-- Assurance Section -->
+<section class="assurance-section">
+
+    <div class="container">
+
+        <div class="assurance-wrapper">
+
+            <div class="assurance-heading text-center">
+
+                <span class="assurance-subtitle">
+                    WHY SHOP WITH US
+                </span>
+
+                <h2 class="assurance-title">
+                    The Golden Trust Promise
+                </h2>
+
+                <p class="assurance-text">
+                    Crafted with authenticity, designed with elegance, and backed by lifelong care.
+                </p>
+
+            </div>
+
+            <div class="row text-center g-4 mt-4">
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="assurance-card">
+
+                        <div class="assurance-icon">
+                            <i class="bi bi-arrow-repeat"></i>
+                        </div>
+
+                        <h5>Easy Exchange</h5>
+
+                        <p>
+                            Flexible exchange policy on eligible jewellery purchases.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="assurance-card">
+
+                        <div class="assurance-icon">
+                            <i class="bi bi-patch-check"></i>
+                        </div>
+
+                        <h5>Certified Purity</h5>
+
+                        <p>
+                            BIS Hallmarked gold and certified gemstone authenticity.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="assurance-card">
+
+                        <div class="assurance-icon">
+                            <i class="bi bi-shield-check"></i>
+                        </div>
+
+                        <h5>Lifetime Service</h5>
+
+                        <p>
+                            Complimentary cleaning and maintenance support.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+
+                    <div class="assurance-card">
+
+                        <div class="assurance-icon">
+                            <i class="bi bi-gem"></i>
+                        </div>
+
+                        <h5>Premium Craftsmanship</h5>
+
+                        <p>
+                            Expert artisans creating timeless jewellery masterpieces.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+ <!-------------------------------------Assurance ends here--------->
+
+  <!-------------------------------------NEWSLETTER starts here--------->
+
+ <section class="flara-newsletter-section">
+
+    <div class="container">
+
+        <div class="newsletter-content">
+
+            <div class="newsletter-logo">
+    <img src="images/logo1.png"
+         alt="Flara Logo"
+         class="newsletter-icon">
+</div>
+
+            <h2 class="newsletter-title">
+                Stay Connected To
+                <span>Timeless Elegance</span>
+            </h2>
+
+            <p class="newsletter-text">
+                Be the first to discover new collections, exclusive launches,
+                heritage stories and curated jewellery experiences.
+            </p>
+
+            <form class="newsletter-form">
+
+                <input type="email"
+                       placeholder="Enter your email address">
+
+                <button type="submit">
+                    Subscribe
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+ <!-------------------------------------footer starts here--------->
+	  <div class="footer">
+            <div class="container">     
+                <div class="row">                       
+                    <div class="col-lg-4 col-sm-4 col-xs-12">
+                        <div class="single_footer">
+                            <h4>Collections</h4>
+
+<ul>
+    <li><a href="#">Bridal Jewellery</a></li>
+    <li><a href="#">Gold Collection</a></li>
+    <li><a href="#">Diamond Jewellery</a></li>
+    <li><a href="#">Party Wear</a></li>
+    <li><a href="#">Luxury Sets</a></li>
+</ul>
+                        </div>
+                    </div><!--- END COL --> 
+                    <div class="col-md-4 col-sm-4 col-xs-12">
+                        <div class="single_footer single_footer_address">
+                            <h4>Quick Links</h4>
+
+<ul>
+    <li><a href="#">About Us</a></li>
+    <li><a href="#">Best Sellers</a></li>
+    <li><a href="#">New Arrivals</a></li>
+    <li><a href="#">Contact</a></li>
+    <li><a href="#">Privacy Policy</a></li>
+</ul>
+                        </div>
+                    </div><!--- END COL -->
+                    <div class="col-md-4 col-sm-4 col-xs-12">
+                        <div class="single_footer single_footer_address">
+                            <h4>Subscribe today</h4>
+                            <div class="signup_form">                           
+                                <form action="#" class="subscribe">
+                                    <input type="text" class="subscribe__input" placeholder="Enter Email Address">
+                                    <button type="button" class="subscribe__btn"><i class="fas fa-paper-plane"></i></button>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="social_profile">
+                            <ul>
+                                <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+<li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li>                                <li><a href="#"><i class="fab fa-google-plus-g"></i></a></li>
+                                <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                            </ul>
+                        </div>                          
+                    </div><!--- END COL -->         
+                </div><!--- END ROW --> 
+                <div class="row">
+                    <div class="col-lg-12 col-sm-12 col-xs-12">
+                        <p class="copyright">
+    Copyright © 2026
+    <a href="#">Flara Exclusive Jewellery</a>.
+    All Rights Reserved.
+</p>
+                    </div><!--- END COL -->                 
+                </div><!--- END ROW -->                 
+            </div><!--- END CONTAINER -->
+        </div>
+	  
+	 <!----------------------footer ends here-->
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) --> 
+    <script src="js/jquery-3.4.1.min.js"></script>
+
+    <!-- Include all compiled plugins (below), or include individual files as needed --> 
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap-4.4.1.js"></script>
+
+    <!--Modals Auto popper--->
+    
+<script>
+
+    function openWishlist() {
+    document.getElementById("wishlistDrawer").classList.add("active");
+    document.getElementById("wishlistOverlay").classList.add("active");
+}
+
+function closeWishlist() {
+    document.getElementById("wishlistDrawer").classList.remove("active");
+    document.getElementById("wishlistOverlay").classList.remove("active");
+}
+
+function openCart() {
+    document.getElementById("cartDrawer").classList.add("active");
+    document.getElementById("cartOverlay").classList.add("active");
+}
+
+function closeCart() {
+    document.getElementById("cartDrawer").classList.remove("active");
+    document.getElementById("cartOverlay").classList.remove("active");
+}  
+
+const slider = document.getElementById('bestSellerRow');
+const prevBtn = document.querySelector('.slider-prev');
+const nextBtn = document.querySelector('.slider-next');
+
+function updateArrows(){
+
+    if(slider.scrollLeft <= 10){
+
+        prevBtn.style.opacity = "0";
+        prevBtn.style.visibility = "hidden";
+
+    }else{
+
+        prevBtn.style.opacity = "1";
+        prevBtn.style.visibility = "visible";
+
+    }
+
+    if(
+        slider.scrollLeft + slider.clientWidth
+        >= slider.scrollWidth - 10
+    ){
+
+        nextBtn.style.opacity = "0";
+        nextBtn.style.visibility = "hidden";
+
+    }else{
+
+        nextBtn.style.opacity = "1";
+        nextBtn.style.visibility = "visible";
+
+    }
+
+}
+
+function scrollBestSeller(amount){
+
+    slider.scrollBy({
+        left: amount,
+        behavior: "smooth"
+    });
+
+    setTimeout(updateArrows,300);
+}
+
+slider.addEventListener('scroll',updateArrows);
+
+window.addEventListener('load',updateArrows);
+
+$(document).ready(function(){
+
+    setTimeout(function(){
+
+        $('#welcomeModal').modal('show');
+
+    }, 4000);
+
+});
+
+/*3D card*/
+
+const cards = document.querySelectorAll(".card");
+let current = 0;
+
+function updateSlider(){
+
+    cards.forEach(card=>{
+        card.className = "card";
+    });
+
+    cards[current].classList.add("active");
+
+    cards[(current - 1 + cards.length) % cards.length]
+        .classList.add("left-1");
+
+    cards[(current - 2 + cards.length) % cards.length]
+        .classList.add("left-2");
+
+    cards[(current + 1) % cards.length]
+        .classList.add("right-1");
+
+    cards[(current + 2) % cards.length]
+        .classList.add("right-2");
+}
+
+function nextSlide(){
+    current++;
+
+    if(current >= cards.length){
+        current = 0;
+    }
+
+    updateSlider();
+}
+
+function prevSlide(){
+    current--;
+
+    if(current < 0){
+        current = cards.length - 1;
+    }
+
+    updateSlider();
+}
+
+document.querySelector(".next-btn").addEventListener("click", nextSlide);
+document.querySelector(".prev-btn").addEventListener("click", prevSlide);
+
+// Initial Load
+updateSlider();
+
+// Auto Slide Every 4 Seconds
+let autoSlide = setInterval(nextSlide, 3000);
+
+// Pause on Hover
+const coverflow = document.querySelector(".coverflow");
+
+coverflow.addEventListener("mouseenter", () => {
+    clearInterval(autoSlide);
+});
+
+coverflow.addEventListener("mouseleave", () => {
+    autoSlide = setInterval(nextSlide, 4000);
+});
+
+
+// ── Smooth parallax ─────────────────────────────────────────────
+
+const parallaxItems = [
+    { img: document.querySelector(".parallax-house  img"),    speed:  0.40 },
+    { img: document.querySelector(".parallax-craft  img"),    speed: -0.35 },
+    { img: document.querySelector(".parallax-story .flara-story-image"), speed: 0.30 }
+];
+
+function runParallax() {
+    const viewH = window.innerHeight;
+
+    parallaxItems.forEach(({ img, speed }) => {
+        if (!img) return;
+        const rect = img.closest("section") 
+                     ? img.closest("section").getBoundingClientRect()
+                     : img.parentElement.getBoundingClientRect();
+
+        // progress: 0 when section bottom enters viewport → 1 when section top leaves
+        const progress = (viewH - rect.top) / (viewH + rect.height);
+        const offset   = (progress - 0.5) * rect.height * speed;
+
+        img.style.transform = `translateY(${offset}px)`;
+    });
+}
+
+// Use rAF so we only paint when the browser is ready
+let ticking = false;
+window.addEventListener("scroll", () => {
+    if (!ticking) {
+        requestAnimationFrame(() => { runParallax(); ticking = false; });
+        ticking = true;
+    }
+}, { passive: true });
+
+runParallax(); // initial call
+
+
+</script>
+
+</body>
+</html>

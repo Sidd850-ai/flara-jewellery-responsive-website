@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="css/bootstrap-4.4.1.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link href="css/cart.css" rel="stylesheet" type="text/css">
+    <link href="css/responsive.css" rel="stylesheet" type="text/css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    
+<div class="wishlist-overlay" id="wishlistOverlay" onclick="closeWishlist()"></div>
+
+<div class="wishlist-drawer" id="wishlistDrawer">
+
+    <div class="wishlist-header">
+
+        <h3>
+            Wishlist
+            <span class="wishlist-count">3</span>
+        </h3>
+
+        <button class="wishlist-close"
+                onclick="closeWishlist()">
+            <i class="bi bi-x-lg"></i>
+        </button>
+
+    </div>
+
+    <div class="wishlist-body">
+
+        <!-- Item 1 -->
+        <div class="wishlist-item">
+
+            <img src="images/party9.jpg"
+                 class="wishlist-img">
+
+            <div class="wishlist-info">
+
+                <h5>Ornate American Diamond Party Set</h5>
+
+                <div class="wishlist-price">
+                    ₹1,57,999
+                </div>
+
+                <button class="wishlist-cart-btn">
+                    Add To Bag
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Item 2 -->
+        <div class="wishlist-item">
+
+            <img src="images/bestsell4.jpg"
+                 class="wishlist-img">
+
+            <div class="wishlist-info">
+
+                <h5>Royal Heritage Gold Bangles</h5>
+
+                <div class="wishlist-price">
+                    ₹45,500
+                </div>
+
+                <button class="wishlist-cart-btn">
+                    Add To Bag
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Item 3 -->
+        <div class="wishlist-item">
+
+            <img src="images/jewel3.jpg"
+                 class="wishlist-img">
+
+            <div class="wishlist-info">
+
+                <h5>Regal Ruby Drop Earrings</h5>
+
+                <div class="wishlist-price">
+                    ₹18,999
+                </div>
+
+                <button class="wishlist-cart-btn">
+                    Add To Bag
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="wishlist-footer">
+
+        <a href="#"
+           class="wishlist-view-btn">
+            View Full Wishlist
+        </a>
+
+    </div>
+
+</div>
+
+<script>
+
+    function openWishlist() {
+    document.getElementById("wishlistDrawer").classList.add("active");
+    document.getElementById("wishlistOverlay").classList.add("active");
+}
+
+function closeWishlist() {
+    document.getElementById("wishlistDrawer").classList.remove("active");
+    document.getElementById("wishlistOverlay").classList.remove("active");
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,787 @@
+/* ============================================================
+   FLARA — RESPONSIVE.CSS
+   Import this AFTER all-jewel.css, cart.css, confirm.css
+   Breakpoints: 1200px | 992px | 768px | 576px | 400px
+   ============================================================ */
+
+
+/* ============================================================
+   ALL-JEWEL — LARGE TABLET (≤1200px)
+   ============================================================ */
+
+@media (max-width: 1200px) {
+
+    .product-container {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .trending-grid {
+        gap: 20px;
+    }
+
+    .trend-card img {
+        height: 420px;
+    }
+
+    .assurance-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+}
+
+
+/* ============================================================
+   ALL-JEWEL + CART HEADER — TABLET (≤992px)
+   ============================================================ */
+
+@media (max-width: 992px) {
+
+    /* Page offset */
+    .all-jewellery-page {
+        margin-top: 100px;
+    }
+
+    /* Product grid — 2 columns via Bootstrap handled,
+       but container padding reduced */
+    .product-container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .products-section {
+        padding: 40px 0;
+    }
+
+    /* Promo banners */
+    .promo-banner,
+    .promo-banner1,
+    .promo-banner2 {
+        height: 360px;
+    }
+
+    .promo-content h2 {
+        font-size: 2.8rem;
+    }
+
+    /* Trending */
+    .trending-section {
+        padding: 60px 0;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+        margin-bottom: 40px;
+    }
+
+    .trending-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .trend-card img {
+        height: 360px;
+    }
+
+    /* Assurance already set to 2-col at 1200 */
+
+    /* Cart drawer — full width on tablet */
+    .cart-drawer {
+        width: 100%;
+    }
+
+    .cart-body {
+        flex-direction: column;
+    }
+
+    .cart-right {
+        border-left: none;
+        border-top: 1px solid #e6dccd;
+    }
+}
+
+
+/* ============================================================
+   ALL-JEWEL + CART — MOBILE (≤768px)
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    /* Page offset */
+    .all-jewellery-page {
+        margin-top: 80px;
+    }
+
+    /* Category strip */
+    .category-strip {
+        padding: 20px 0 18px;
+        border-radius: 0 0 18px 18px;
+    }
+
+    .jewelry-container {
+        padding-left: 0;
+    }
+
+    /* Breadcrumb */
+    .breadcrumb-flara {
+        font-size: 12px;
+        gap: 8px;
+        margin-bottom: 18px;
+    }
+
+    /* Filter bar (already in source but ensure consistency) */
+    .filter-bar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .filter-left {
+        gap: 8px;
+    }
+
+    .filter-btn {
+        height: 40px;
+        padding: 0 18px;
+        font-size: 13px;
+    }
+
+    .filter-divider {
+        display: none;
+    }
+
+    .category-tabs {
+        gap: 8px;
+    }
+
+    .category-tabs a {
+        height: 38px;
+        padding: 0 14px;
+        font-size: 12px;
+    }
+
+    .filter-right {
+        width: 100%;
+    }
+
+    .filter-right select {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    /* Products */
+    .product-image-wrap img {
+        height: 240px;
+    }
+
+    /* Promo banners */
+    .promo-banner,
+    .promo-banner1,
+    .promo-banner2 {
+        height: 280px;
+    }
+
+    .promo-content h2 {
+        font-size: 2rem;
+        margin: 12px 0;
+    }
+
+    .promo-content span {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    /* Trending */
+    .trending-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trend-card img {
+        height: 300px;
+    }
+
+    .overlay {
+        font-size: 22px;
+        bottom: 20px;
+        left: 20px;
+    }
+
+    /* Assurance */
+    .assurance-section {
+        padding: 50px 0;
+    }
+
+    .assurance-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .assurance-grid i {
+        font-size: 30px;
+    }
+
+    /* Cart drawer */
+    .cart-header {
+        padding: 16px 20px;
+    }
+
+    .cart-left {
+        padding: 20px;
+    }
+
+    .cart-right {
+        padding: 20px;
+    }
+
+    .cart-product-img {
+        width: 90px;
+        height: 90px;
+    }
+
+    .cart-footer {
+        padding: 16px 20px;
+    }
+
+    /* Wishlist drawer */
+    .wishlist-drawer {
+        width: 100%;
+        right: -100%;
+    }
+}
+
+
+/* ============================================================
+   ALL-JEWEL — SMALL MOBILE (≤576px)
+   ============================================================ */
+
+@media (max-width: 576px) {
+
+    .all-jewellery-page {
+        margin-top: 70px;
+    }
+
+    .product-container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .product-image-wrap img {
+        height: 210px;
+    }
+
+    .product-name {
+        font-size: 13px;
+    }
+
+    .product-price {
+        font-size: 13px;
+    }
+
+    /* Promo */
+    .promo-banner,
+    .promo-banner1,
+    .promo-banner2 {
+        height: 220px;
+    }
+
+    .promo-content h2 {
+        font-size: 1.6rem;
+    }
+
+    /* Section title */
+    .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 28px;
+    }
+
+    /* Trending */
+    .trending-section {
+        padding: 40px 0;
+    }
+
+    .trend-card img {
+        height: 250px;
+    }
+
+    /* Assurance — single column */
+    .assurance-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+
+    /* Cart item layout */
+    .cart-item {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .cart-product-img {
+        width: 100%;
+        height: 200px;
+        border-radius: 10px;
+    }
+
+    .cart-price-area {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}
+
+
+/* ============================================================
+   CART / CHECKOUT HEADER — TABLET (≤992px)
+   Already in cart.css, extended here for safety
+   ============================================================ */
+
+@media (max-width: 992px) {
+
+    .flara-header {
+        padding: 22px 20px 40px;
+    }
+
+    .header-container {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        font-size: 11px;
+        gap: 10px;
+    }
+
+    .secured {
+        font-size: 10px;
+        padding: 8px 14px;
+    }
+
+    .hero-section {
+        margin-top: 36px;
+    }
+
+    .hero-section h1 {
+        font-size: 2.8rem;
+    }
+}
+
+
+/* ============================================================
+   CHECKOUT PAGE — TABLET (≤992px)
+   ============================================================ */
+
+@media (max-width: 992px) {
+
+    .checkout-page {
+        padding-top: 40px;
+    }
+
+    .checkout-page .container {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .checkout-card,
+    .order-summary {
+        padding: 24px;
+    }
+
+    .order-summary {
+        position: static;
+        margin-top: 20px;
+    }
+
+    .field-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .summary-product strong {
+        font-size: 18px;
+    }
+
+    .summary-total strong {
+        font-size: 24px;
+    }
+
+    .trust-row {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 16px;
+    }
+}
+
+
+/* ============================================================
+   CHECKOUT PAGE — MOBILE (≤768px)
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    .checkout-page {
+        padding-top: 30px;
+        padding-bottom: 20px;
+    }
+
+    .checkout-page h3 {
+        font-size: 20px;
+        padding-bottom: 14px;
+    }
+
+    .checkout-card,
+    .order-summary {
+        padding: 20px 16px;
+        border-radius: 14px;
+    }
+
+    .lux-input {
+        height: 46px;
+        font-size: 14px;
+    }
+
+    .payment-option {
+        padding: 14px;
+        gap: 10px;
+    }
+
+    .option-icon {
+        width: 38px;
+        height: 38px;
+        font-size: 15px;
+    }
+
+    .summary-product img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .summary-product h5 {
+        font-size: 15px;
+    }
+
+    .coupon-box {
+        flex-direction: column;
+    }
+
+    .coupon-box input {
+        width: 100%;
+    }
+
+    .coupon-box button {
+        height: 46px;
+        border-radius: 10px;
+    }
+
+    .place-order-btn {
+        height: 50px;
+        font-size: 14px;
+    }
+}
+
+
+/* ============================================================
+   CHECKOUT HEADER — SMALL MOBILE (≤576px)
+   ============================================================ */
+
+@media (max-width: 576px) {
+
+    .flara-header {
+        padding: 18px 16px 32px;
+    }
+
+    .logoimg img {
+        height: 54px;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section::before {
+        width: 50px;
+        margin-bottom: 24px;
+    }
+
+    .sub-features {
+        font-size: 10px;
+        gap: 8px;
+        letter-spacing: 2px;
+    }
+
+    .nav-links {
+        font-size: 10px;
+        gap: 6px;
+    }
+
+    .secured {
+        display: none; /* hide on very small screens to save space */
+    }
+}
+
+
+/* ============================================================
+   CONFIRM PAGE — MOBILE (≤768px)
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    .order-success-page {
+        padding: 100px 16px 60px;
+        align-items: flex-start;
+    }
+
+    .success-card {
+        padding: 36px 24px;
+        border-radius: 14px;
+    }
+
+    .success-icon {
+        width: 72px;
+        height: 72px;
+        font-size: 30px;
+        margin-bottom: 18px;
+    }
+
+    .success-card h1 {
+        font-size: 30px;
+    }
+
+    .success-message {
+        font-size: 15px;
+        margin-bottom: 24px;
+    }
+
+    .order-info {
+        padding: 20px 0;
+        margin-bottom: 22px;
+    }
+
+    .info-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 4px;
+        margin-bottom: 14px;
+    }
+
+    .product-summary {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding: 14px;
+    }
+
+    .product-summary img {
+        width: 100%;
+        height: 180px;
+        border-radius: 10px;
+    }
+
+    .delivery-box {
+        flex-direction: column;
+        gap: 10px;
+        padding: 16px;
+        text-align: center;
+    }
+
+    .delivery-box i {
+        font-size: 24px;
+    }
+
+    .success-actions {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .btn-gold,
+    .btn-outline {
+        width: 100%;
+        text-align: center;
+        padding: 13px 20px;
+        font-size: 14px;
+    }
+}
+
+
+/* ============================================================
+   CONFIRM PAGE — SMALL MOBILE (≤576px)
+   ============================================================ */
+
+@media (max-width: 576px) {
+
+    .order-success-page {
+        padding: 80px 12px 50px;
+    }
+
+    .success-card {
+        padding: 28px 16px;
+    }
+
+    .success-card h1 {
+        font-size: 24px;
+    }
+
+    .success-tag {
+        font-size: 11px;
+        padding: 6px 14px;
+    }
+
+    .success-message {
+        font-size: 14px;
+    }
+
+    .product-summary h4 {
+        font-size: 15px;
+    }
+
+    .delivery-box h5 {
+        font-size: 14px;
+    }
+
+    .delivery-box p {
+        font-size: 13px;
+    }
+}
+
+
+/* ============================================================
+   VERY SMALL DEVICES (≤400px)
+   ============================================================ */
+
+@media (max-width: 400px) {
+
+    .product-image-wrap img {
+        height: 180px;
+    }
+
+    .filter-btn {
+        height: 36px;
+        padding: 0 14px;
+        font-size: 12px;
+    }
+
+    .category-tabs a {
+        height: 34px;
+        padding: 0 10px;
+        font-size: 11px;
+    }
+
+    .promo-content h2 {
+        font-size: 1.3rem;
+    }
+
+    .success-card h1 {
+        font-size: 20px;
+    }
+
+    .hero-section h1 {
+        font-size: 1.7rem;
+    }
+
+    .assurance-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* ============================================================
+   CAROUSEL SLIDE CONTENT — MOBILE FIX
+   ============================================================ */
+
+@media (max-width: 768px) {
+
+    /* Slide 1 — hero overlay */
+    .hero-overlay {
+        padding: 0 20px;
+        justify-content: flex-end;
+        padding-bottom: 40px;
+    }
+
+    .hero-heading {
+        font-size: 2rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .hero-brand {
+        font-size: 0.75rem;
+        letter-spacing: 0.15em;
+    }
+
+    .hero-sub {
+        font-size: 0.8rem;
+        margin-bottom: 1rem;
+    }
+
+    .hero-sub br {
+        display: none;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.6rem;
+        width: 100%;
+    }
+
+    /* Slide 3 — silver-content */
+    .silver-content {
+        top: auto;
+        left: 50%;
+        bottom: 20px;
+        transform: translateX(-50%);
+    }
+
+    /* Slide 4 — gold-content */
+    .gold-content {
+        top: auto;
+        right: auto;
+        left: 50%;
+        bottom: 20px;
+        transform: translateX(-50%);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .hero-heading {
+        font-size: 1.6rem;
+    }
+
+    .hero-sub {
+        display: none; /* too cramped on very small screens */
+    }
+}
+
+@media (max-width: 768px) {
+
+    .carousel-item {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .gold-content {
+        position: absolute;
+        top: auto;
+        right: auto;
+        left: 50%;
+        bottom: 20px;
+        transform: translateX(-50%);
+        white-space: nowrap;
+    }
+
+    .silver-content {
+        position: absolute;
+        top: auto;
+        left: 50%;
+        bottom: 20px;
+        transform: translateX(-50%);
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 768px) {
+    .carousel-indicators {
+        bottom: -40px;
+    }
+}

@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Checkout</title>
+
+     <!-- Bootstrap -->
+    <link href="css/bootstrap-4.4.1.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+	<link href="css/style.css" rel="stylesheet" type="text/css">
+    <link href="css/cart.css" rel="stylesheet" type="text/css">
+    <link href="css/responsive.css" rel="stylesheet" type="text/css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <header class="flara-header">
+  <div class="header-container">
+    <div class="logoimg"><img src="images/logo.png" alt="logo"></div>
+    
+    <nav class="nav-links">
+
+    <span class="completed">BAG</span>
+
+    <span class="separator">
+        <i class="fas fa-chevron-right"></i>
+    </span>
+
+    <span class="active">CHECKOUT</span>
+
+    <span class="separator">
+        <i class="fas fa-chevron-right"></i>
+    </span>
+
+    <span>CONFIRMATION</span>
+
+</nav>
+    
+    <div class="secured">
+      <i class="lock-icon">🔒</i> SECURED
+    </div>
+  </div>
+
+  <div class="hero-section">
+    <h1>Complete Your Acquisition</h1>
+    <div class="sub-features">
+      <span>WHITE-GLOVE DELIVERY</span>
+      <span>•</span>
+      <span>LIFETIME AUTHENTICITY</span>
+      <span>•</span>
+      <span>INSURED TRANSIT</span>
+    </div>
+  </div>
+</header>
+
+<section class="checkout-page">
+    <div class="container">
+
+        <form id="checkoutForm" novalidate>
+        <div class="row">
+
+            <!-- LEFT -->
+            <div class="col-lg-7 px-lg-3">
+
+                <div class="checkout-card">
+                    <div class="card-head">
+                        <span class="step-no">01</span>
+                        <h3>Contact Information</h3>
+                    </div>
+
+                    <div class="field-group">
+                        <label class="field-label" for="fullName">Full Name</label>
+                        <input class="lux-input form-control" type="text" id="fullName" name="fullName" placeholder="As it appears on your ID" autocomplete="name">
+                        <div class="invalid-feedback" id="fullNameError">Please enter your full name.</div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field-group">
+                            <label class="field-label" for="email">Email Address</label>
+                            <input class="lux-input form-control" type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email">
+                            <div class="invalid-feedback" id="emailError">Enter a valid email address.</div>
+                        </div>
+                        <div class="field-group">
+                            <label class="field-label" for="phone">Phone Number</label>
+                            <input class="lux-input form-control" type="tel" id="phone" name="phone" placeholder="10-digit mobile number" autocomplete="tel">
+                            <div class="invalid-feedback" id="phoneError">Enter a valid 10-digit mobile number.</div>
+                            <div class="field-hint">We'll text order updates here.</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checkout-card">
+                    <div class="card-head">
+                        <span class="step-no">02</span>
+                        <h3>Shipping Address</h3>
+                    </div>
+
+                    <div class="field-group">
+                        <label class="field-label" for="address">Address</label>
+                        <input class="lux-input form-control" type="text" id="address" name="address" placeholder="Flat, house no., street, area" autocomplete="street-address">
+                        <div class="invalid-feedback" id="addressError">Please enter your address.</div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field-group">
+                            <label class="field-label" for="city">City</label>
+                            <input class="lux-input form-control" type="text" id="city" name="city" placeholder="City" autocomplete="address-level2">
+                            <div class="invalid-feedback" id="cityError">Please enter your city.</div>
+                        </div>
+                        <div class="field-group">
+                            <label class="field-label" for="state">State</label>
+                            <input class="lux-input form-control" type="text" id="state" name="state" placeholder="State" autocomplete="address-level1">
+                            <div class="invalid-feedback" id="stateError">Please enter your state.</div>
+                        </div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field-group">
+                            <label class="field-label" for="pincode">Pincode</label>
+                            <input class="lux-input form-control" type="text" inputmode="numeric" id="pincode" name="pincode" placeholder="6-digit pincode" autocomplete="postal-code">
+                            <div class="invalid-feedback" id="pincodeError">Enter a valid 6-digit pincode.</div>
+                        </div>
+                        <div class="field-group">
+                            <label class="field-label" for="country">Country</label>
+                            <input class="lux-input form-control" type="text" id="country" name="country" value="India" readonly>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="checkout-card">
+                    <div class="card-head">
+                        <span class="step-no">03</span>
+                        <h3>Payment Method</h3>
+                    </div>
+
+                    <label class="payment-option" for="payUpi">
+                        <input class="raw-radio" type="radio" name="payment" id="payUpi" value="upi">
+                        <span class="option-radio" aria-hidden="true"></span>
+                        <span class="option-icon"><i class="bi bi-qr-code"></i></span>
+                        <span>
+                            <span class="option-title">UPI</span>
+                            <span class="option-sub">Pay instantly via GPay, PhonePe or Paytm</span>
+                        </span>
+                    </label>
+
+                    <label class="payment-option" for="payCard">
+                        <input class="raw-radio" type="radio" name="payment" id="payCard" value="card">
+                        <span class="option-radio" aria-hidden="true"></span>
+                        <span class="option-icon"><i class="bi bi-credit-card"></i></span>
+                        <span>
+                            <span class="option-title">Credit / Debit Card</span>
+                            <span class="option-sub">Visa, Mastercard and RuPay accepted</span>
+                        </span>
+                    </label>
+
+                    <label class="payment-option" for="payNetbanking">
+                        <input class="raw-radio" type="radio" name="payment" id="payNetbanking" value="netbanking">
+                        <span class="option-radio" aria-hidden="true"></span>
+                        <span class="option-icon"><i class="bi bi-bank"></i></span>
+                        <span>
+                            <span class="option-title">Net Banking</span>
+                            <span class="option-sub">All major Indian banks supported</span>
+                        </span>
+                    </label>
+
+                    <div class="invalid-feedback" id="paymentError">Please select a payment method.</div>
+                </div>
+
+            </div>
+
+            <!-- RIGHT -->
+            <div class="col-lg-5 px-lg-3">
+
+                <div class="order-summary" id="orderSummary" data-price="48000" data-qty="1" data-gst="4500" data-shipping="0">
+
+                    <h3>Order Summary</h3>
+
+                    <div class="summary-product">
+
+                        <img src="images/bestsell1.webp" alt="Golden Kerala Necklace Set">
+
+                        <div>
+                            <h5>Golden Kerala Necklace Set</h5>
+                            <span>Qty: 1</span>
+                        </div>
+
+                        <strong>₹85,000</strong>
+
+                    </div>
+
+                    <div class="coupon-box">
+                        <input type="text" id="couponInput" placeholder="Gift Card or Coupon" autocomplete="off">
+                        <button type="button" id="applyCouponBtn">Apply</button>
+                    </div>
+                    <div class="coupon-msg" id="couponMsg" aria-live="polite"></div>
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="subtotalAmount">₹85,000</span>
+                    </div>
+
+                    <div class="summary-row discount-row" id="discountRow" hidden>
+                        <span>Discount <span id="discountCodeLabel"></span></span>
+                        <span id="discountAmount">−₹0</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <span id="shippingAmount">Free</span>
+                    </div>
+
+                    <div class="summary-row">
+                        <span>GST</span>
+                        <span>₹4,500</span>
+                    </div>
+
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <strong>₹89,500</strong>
+                    </div>
+
+<button type="button"
+        class="jewel-btn-outline-gold place-order-btn"
+        id="placeOrderBtn"
+        onclick="window.location.href='confirmation.html';">
+    Place Order
+</button>
+
+                    <div class="trust-row">
+                        <div class="trust-item"><i class="bi bi-patch-check"></i>Hallmark Certified</div>
+                        <div class="trust-item"><i class="bi bi-shield-check"></i>Insured Shipping</div>
+                        <div class="trust-item"><i class="bi bi-arrow-return-left"></i>7-Day Returns</div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+        </form>
+    </div>
+</section>
+
+    <!-- jQuery (necessary for Bootstrap's JavaScript plugins) --> 
+    <script src="js/jquery-3.4.1.min.js"></script>
+
+    <!-- Include all compiled plugins (below), or include individual files as needed --> 
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap-4.4.1.js"></script>
+
+</body>
+</html>
